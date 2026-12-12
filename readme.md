@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://rahuldangi.xyz"><b>rahuldangi.xyz</b></a> ·
   <a href="https://rahuldangi.xyz/#work">Case studies</a> ·
-  <a href="https://linkedin.com/in/rahul-dangi8962">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/rahuldangiz/">LinkedIn</a> ·
   <a href="https://rahuldangi.xyz/#contact">Contact</a>
 </p>
 
