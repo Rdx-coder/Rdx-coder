@@ -1,336 +1,89 @@
-# Hi 👋, I'm Rahul Dangi
+# Hi, I'm Rahul Dangi 👋
 
-### Coordinator @ Dangi Innovation Lab | Product Engineer | System Architect
+### Founding Member & CTO · [Dangi Innovation Lab](https://www.dangiinnovationlab.com) · [Nirmala Global USA](https://nirmalaglobalusa.com)
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=0B3C5D&center=true&vCenter=true&width=900&lines=Building+Impact-Driven+Digital+Products;Coordinator+at+Dangi+Innovation+Lab;Engineering+Scalable+Cloud+Platforms;Java+%7C+MERN+%7C+AWS+%7C+DevOps;Transforming+Ideas+Into+Production+Systems;Building+Solutions+That+Create+Real+Impact" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=0B3C5D&center=true&vCenter=true&width=900&lines=Founding+Member+%26+CTO;Building+products+from+idea+to+production;AI+drafts%2C+people+decide;Built+for+India+and+Nepal" alt="Founding Member and CTO, building products from idea to production" />
+</p>
+
+<p align="center">
+  <a href="https://rahuldangi.xyz"><b>rahuldangi.xyz</b></a> ·
+  <a href="https://rahuldangi.xyz/#work">Case studies</a> ·
+  <a href="https://linkedin.com/in/rahul-dangi8962">LinkedIn</a> ·
+  <a href="https://rahuldangi.xyz/#contact">Contact</a>
 </p>
 
 ---
 
-# 🚀 About Me
+## About me
 
-I'm Rahul Dangi, a Product Engineer and Coordinator at Dangi Innovation Lab, where I work with a collaborative team focused on building scalable digital products, automation systems, AI-powered platforms, and technology-driven solutions.
+I'm a Founding Member & CTO at **Dangi Innovation Lab** and **Nirmala Global USA**. I take products from the first idea to production: research, product design, architecture, full-stack engineering, AI workflows, deployment and launch.
 
-My work combines engineering, product thinking, system architecture, automation, and business understanding to help transform ideas into practical, production-ready solutions.
+- **Dangi Innovation Lab:** I designed and built every DIL product end to end, and I own architecture, engineering, AI systems, deployment and launch for the product portfolio.
+- **Nirmala Global USA:** I work directly with the founder and CEO and own product end to end, from prototypes and MVPs to full-stack development, deployment, hosting and CI/CD, the website, SEO and the technology budget.
 
-At Dangi Innovation Lab, we believe innovation is not only about building software—it is about solving meaningful problems, creating useful systems, and delivering long-term value for people, businesses, and communities.
-
-Currently, I am contributing to the development of Human Reputation Network (HRN), a next-generation professional identity platform designed to move beyond traditional resumes by combining verified achievements, AI-powered storytelling, and reputation-driven career intelligence.
-
----
-
-## 🎯 What I Do
-
-* Backend Engineering
-* Product Architecture
-* Full Stack Development
-* Cloud Infrastructure
-* DevOps Automation
-* AI-Powered Applications
-* Technical SEO
-* Workflow Optimization
-* Enterprise System Design
-* Product Strategy & Execution
+M.Tech in Computer Science, with about two years of freelance product work before that.
 
 ---
 
-## 🏢 Dangi Innovation Lab
+## Products I've built at Dangi Innovation Lab
 
-### Innovation, Technology & Product Development Ecosystem
+| Product | What it does | Stage |
+|---|---|---|
+| [**MindCareOS**](https://mindcareos.com) | Clinician-supervised practice platform for mental health care: intake, PHQ-9 / GAD-7 / DASS-21 scoring, AI-assisted draft reports a clinician approves. · [Case study](https://rahuldangi.xyz/work/mindcareos) | Live |
+| [**DAMOS**](https://damosai.com) | An AI social media team for brands and agencies. Owl writes posts and makes Reels in each brand's voice, sends them for approval and publishes them. · [Case study](https://rahuldangi.xyz/work/damos) | Live |
+| **LegalOS** | Legal scrutiny workflow for banks and panel law firms in India, from document upload to a DSC-signed Legal Scrutiny Report. · [Case study](https://rahuldangi.xyz/work/legalos) | Pilot |
+| [**Hamro Agro**](https://hamroagro.org) | Farming app for India and Nepal in English, Hindi and Nepali: produce marketplace, nearby agri shops, daily mandi prices, offline field surveys. · [Case study](https://rahuldangi.xyz/work/hamro-agro) | Beta |
+| **LifeDot Kavach** | QR emergency medical ID for helmets, wallets and phones. Helpers scan and act, no app or login. · [Case study](https://rahuldangi.xyz/work/lifedot-kavach) | Pilot |
+| [**Voice Health Twin**](https://sonic-wellness-hub.lovable.app) | Voice wellness tracker that learns how you normally sound and shows trends against your own baseline. · [Case study](https://rahuldangi.xyz/work/voice-health-twin) | Beta |
+| [**IdeaDNA**](https://startup-dna-forge.lovable.app/) | AI lab that evolves a startup idea into sharper variations, scores them and turns the winner into a launch plan. · [Case study](https://rahuldangi.xyz/work/ideadna) | Beta |
+| [**HRN**](https://hrn-one.vercel.app/methodology) | Human Reputation Network: a verified impact profile and 0 to 1000 score built only from evidence that others confirm. · [Case study](https://rahuldangi.xyz/work/hrn) | Prototype |
+| [**Shree Ram Tours & Travels**](https://shreeramtourandtravel.in/) | Car and bus rental website for a travel business in Indore. · [Case study](https://rahuldangi.xyz/work/shree-ram-tours) | Live |
 
-Dangi Innovation Lab is a technology and innovation-driven ecosystem focused on designing and building scalable digital products, enterprise systems, automation solutions, AI-powered platforms, and community-focused initiatives.
-
-As a Coordinator, my role is to support product development, technical execution, system planning, collaboration, and implementation across different initiatives within the DIL ecosystem.
-
-### Focus Areas
-
-* Digital Identity Systems
-* AI Applications
-* Enterprise Software
-* SaaS Platforms
-* Cloud Infrastructure
-* Workflow Automation
-* Business Technology Solutions
-* Community-Driven Innovation
+**Also building:** [DIL-VVDX](https://dil-vvdx.com) (learn, build, earn and launch community) · [Dangi Realty Group](https://dangirealtygroup.com) · [Dangi Realty International](https://dangirealtyinternational.com)
 
 ---
 
-# 🔭 Currently Building
+## How I build
 
-## Human Reputation Network — HRN
-
-A next-generation professional identity platform designed to move beyond traditional resumes and create a more trust-based career identity system.
-
-### Key Features
-
-* Verified Professional Identity
-* Dynamic Career Profiles
-* AI-Generated Career Stories
-* Reputation-Based Trust Scoring
-* Recruiter Intelligence Layer
-* Professional Knowledge Graph
-* Achievement Verification System
-
-### Technology Stack
-
-* Next.js
-* TypeScript
-* PostgreSQL
-* Prisma
-* Clerk Authentication
-* AI Integrations
-* Cloud Infrastructure
+- **AI drafts, people decide.** In MindCareOS the clinician approves every report, in DAMOS the team approves every post, in LifeDot Kavach the user approves the AI summary.
+- **Privacy and trust by design.** Consent flows, role-based access, isolated workspaces, audit logs and version history are part of the first build.
+- **Built for India and Nepal.** Hindi, Hinglish and Nepali where users need them, simple screens, and apps that keep working on weak networks.
+- **Small first, then pilot.** Ship the smallest useful version, put it in front of real users, and grow from what they actually do.
 
 ---
 
-# 💼 Professional Experience
+## Tech I work with
 
-## VVD Live
+**Product & AI:** product strategy · MVP scoping · LLM APIs · AI workflows · human-in-the-loop review · automation (n8n)
 
-### Full Stack Product Engineer
+**Frontend:** React · Next.js · TypeScript / JavaScript · Tailwind CSS
 
-### Responsibilities
+**Backend & data:** Node.js · Express · Java · REST APIs · Supabase · PostgreSQL · MongoDB · MySQL
 
-* Platform architecture improvement
-* Backend system optimization
-* Technical SEO implementation
-* Core Web Vitals optimization
-* Production deployment management
-* API integrations and maintenance
-* Performance-focused product improvement
+**Delivery:** AWS · Docker · GitHub Actions · CI/CD · domains, DNS and hosting
+
+**Growth:** technical SEO · Google Search Console · landing pages
 
 ---
 
-## Kubergroup
+## Earlier work
 
-### Enterprise Stock Management System
+- **VVD Live:** full stack product engineer (platform architecture, backend, technical SEO, Core Web Vitals, deployments).
+- **Kubergroup:** enterprise stock management system in Java, MySQL, Docker and AWS.
+- **Freelance:** business websites, SEO platforms, cloud deployments, automation tools and MVPs.
 
-### Achievements
-
-* Developed enterprise inventory workflows
-* Built Java-based backend services
-* Optimized MySQL database operations
-* Implemented Docker containerization
-* Managed AWS deployment workflows
-* Improved operational efficiency through automation
-
-### Technology
-
-Java • JSP • Servlet • JDBC • MySQL • Docker • AWS
+**Education:** M.Tech, Computer Science (DAVV, Indore) · B.Tech, Computer Science Engineering · Full Stack Development certification, Coding Ninjas
 
 ---
-
-## Independent Consulting
-
-### Projects Delivered
-
-* Business websites
-* SEO-focused platforms
-* Cloud deployment solutions
-* Automation systems
-* Data processing tools
-* Performance optimization projects
-* Product MVPs and internal tools
-
----
-
-# 🚀 Featured Projects
-
-## Human Reputation Network — HRN
-
-A professional identity platform focused on trust, verification, and career intelligence.
-
-### Tech
-
-Next.js • PostgreSQL • Prisma • AI • Cloud Infrastructure
-
----
-
-## DIL Ecosystem
-
-An innovation ecosystem supporting digital products, automation initiatives, community programs, research-driven ideas, and enterprise solutions.
-
----
-
-## Kubergroup ERP
-
-Enterprise inventory and operations management platform.
-
-### Highlights
-
-* Inventory automation
-* Workflow optimization
-* Cloud deployment
-* Database optimization
-* Operational process improvement
-
----
-
-## Shree Ram Tour & Travel
-
-Business website focused on visibility, growth, SEO, and organic traffic acquisition.
-
-### Highlights
-
-* SEO architecture
-* Blog structure
-* Technical optimization
-* Performance enhancement
-* Local business growth support
-
----
-
-# 🛠 Technology Stack
-
-## Backend
-
-* Java
-* JSP / Servlet
-* JDBC
-* Node.js
-* Express.js
-* REST APIs
-
-## Frontend
-
-* React
-* Next.js
-* JavaScript
-* TypeScript
-* Tailwind CSS
-
-## Database
-
-* PostgreSQL
-* MongoDB
-* MySQL
-
-## Cloud & DevOps
-
-* AWS
-* Docker
-* GitHub Actions
-* CI/CD Pipelines
-* Linux Servers
-
-## Additional Skills
-
-* Technical SEO
-* Performance Optimization
-* System Design
-* Product Architecture
-* Workflow Automation
-* AI Integration
-* Product Documentation
-* Digital Transformation
-
----
-
-# 🏗 Engineering Focus
-
-* Backend Architecture
-* Scalable APIs
-* Database Optimization
-* Cloud Deployments
-* Automation Workflows
-* Product Scalability
-* AI-Augmented Applications
-* Enterprise System Design
-* Performance-Driven Development
-
----
-
-# 📈 Business Impact
-
-✅ Production systems deployed on AWS
-
-✅ Enterprise workflow automation
-
-✅ Cloud-native deployment workflows
-
-✅ Performance optimization initiatives
-
-✅ SEO-driven business growth implementation
-
-✅ Full product lifecycle contribution
-
-✅ Cross-functional product collaboration
-
-✅ Practical technology solutions for real business needs
-
----
-
-# 🏆 Achievements
-
-* Built and deployed enterprise-grade software systems
-* Developed production-ready cloud-hosted applications
-* Implemented Docker-based deployment workflows
-* Improved platform performance and technical SEO
-* Delivered multiple client projects successfully
-* Contributed to product architecture and execution across multiple initiatives
-* Full Stack Development Certification – Coding Ninjas
-* 2+ Years of Hands-On Software Development Experience
-
----
-
-# 🎓 Education
-
-## Master of Technology — M.Tech
-
-Computer Science
-DAVV, Indore
-
----
-
-## Bachelor of Technology — B.Tech
-
-Computer Science Engineering
-
----
-
-# 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rdx-coder&show_icons=true&theme=default&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdx-coder&layout=compact&hide_border=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=rdx-coder&show_icons=true&hide_border=true" width="48%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdx-coder&layout=compact&hide_border=true" width="48%" alt="Top languages" />
 </p>
 
 ---
 
-# 🤝 Let's Connect
+## Let's talk
 
-🌐 Portfolio:
-https://rdx-coder.github.io/rahul
-
-💼 LinkedIn:
-https://linkedin.com/in/rahul-dangi8962
-
-📧 Open to:
-
-* Full-Time Opportunities
-* Product Engineering Roles
-* Technical Consulting
-* Startup Collaborations
-* Cloud & Automation Projects
-* AI Product Development
-* Innovation & Community Projects
-
----
-
-# 💡 Engineering Philosophy
-
-> Technology should solve real-world problems.
-
-I believe in:
-
-* Building systems that scale
-* Designing products people actually use
-* Automating repetitive work
-* Measuring outcomes instead of outputs
-* Creating long-term value through engineering
-* Working with clarity, collaboration, and disciplined execution
-
----
-
-### “Build Products. Create Systems. Deliver Impact.”
+Open to building products, pilots and partnerships, and to conversations about product engineering. The best way to reach me is the contact form on **[rahuldangi.xyz](https://rahuldangi.xyz/#contact)**.
